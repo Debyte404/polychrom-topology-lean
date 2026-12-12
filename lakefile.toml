@@ -1,0 +1,18 @@
+name = "polychrom-topology-lean"
+version = "0.1.0"
+keywords = ["math", "topology"]
+defaultTargets = ["PolychromTopology"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+weak.linter.mathlibStandardSet = true
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.0-rc2"
+
+[[lean_lib]]
+name = "PolychromTopology"
