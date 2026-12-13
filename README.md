@@ -8,7 +8,7 @@ The C++ exact intersection tests are unchanged; the grids only produce
 candidate sets that include every **intersecting** segment the distances allow.
 These lemmas are the mathematical part of that claim.
 
-## Theorems (`PolychromTopology/Bounds.lean`)
+## Theorems (`PolychromTopology/Bounds.lean`, 11 total)
 
 | theorem | statement |
 |---|---|
